@@ -5,7 +5,8 @@ import { Observable } from 'rxjs';
 
 @Injectable({ providedIn: 'root' })
 export class CustomerService {
-  private baseUrl = 'http://localhost:5000/api/customers';
+  // private baseUrl = 'http://localhost:5000/api/customers';
+  private baseUrl = 'http://backend-crud.runasp.net/api/customers';
 
   constructor(private http: HttpClient) {}
 
